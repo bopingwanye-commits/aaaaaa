@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>面接練習ツール</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 24px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 24px;
+    }
+    .interviewer {
+      margin: 16px 0;
+    }
+    .interviewer img {
+      max-width: 200px;
+      height: auto;
+    }
+    .question-box {
+      margin: 24px 0;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: #fafafa;
+      border: 1px solid #e0e0e0;
+      min-height: 80px;
+      font-size: 18px;
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+    .status {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 16px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+    button {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: none;
+      font-size: 15px;
+      cursor: pointer;
+      background: #4a90e2;
+      color: #fff;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.1s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+    button.secondary {
+      background: #9e9e9e;
+    }
+    button:disabled {
+      opacity: 0.5;
+      cursor: default;
+      box-shadow: none;
+    }
+    button:not(:disabled):hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+    .notice {
+      font-size: 13px;
+      color: #888;
+      margin-top: 8px;
+      min-height: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>面接練習ツール</h1>
+    <p>質問が音声で流れたら、声に出して回答してみましょう。<br>
+    答え終わったら「回答終了」ボタンを押すと、次の質問に進みます。</p>
+
+    <div class="interviewer">
+      <!-- 画像ファイル不要 ／ このまま使えます -->
+      <img
+        alt="面接官のイラスト"
+        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAlgAAAFICAIAAACHgiBLAAAgAElEQVR4nOydd5xcV7b/9ySZyaQk2RZlWZbdqqur7pgCk3H7xZAjJkx2mimD74CxPcL4Z4Xve/vfQHlf9COK33Qq0iAhpADV2OggYvP3Z1dV3VTW3vruqyu6+7u7qpOslmWJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJEmSpH2Qn5+fPx8+fPj48eMbGxv39/dLlizhn//8J7m5udnZ2YWFhXPnzt2/f//+/fuPGTOGV155BQACwOv1MjIyJh8+fNi6dSuA/fv306dPHzp0aNOmTRs3bjw2NtbKykoAWFhYyMvL4+PjQ0NDv/zyC9u3b583bx4A9uzZg4ODkydPzsyZMwBYt24dLy+vCRMmHD16FPD7779nzpxBQUEB8Pnnn9OnTwfAwoULkZGRsLOzc/nyZQDOnz/fvn37Jk+enDNnDgCPHz/+4YcfMjMzY2NjI0yYMPbs2QMAKioq6OvrQ0ZGBsDq1avx8fFVVla6d++eYcOGAXDq1Ck+Pj4sLCwA6PX6smXLGBoaQkhICADHjx/Hx8fTpk0bY8aMAGD58uXs2bNHUFAQQkJCbNy4EYCSkhL37t0DALdu3cLHx4ejR49euXIlgG3btnHjxk1xcXHCwsIYOnTo0aNH//Wvf0VHR8PPz0+ZMmXOnDkAYGVlBR8fH3379m3btk1KSkpERIR9+/b19vbCw8P39/f5+flpaWmWLVuG9vZ2eXl5ANCqVSvCwsLq1asHUFJSIiAgQF1dHRoaGoiLi3PkyBHIyMjnn39eXFy8Zs0aAOPHj//nP/9BSEjI2bNnZ2VlkZaW5scff/Ts2ZNPP/0UQK9evWRkZLBnzx4A3Lt3j5aWFt++fTv8/PylS5f4+Phwc3Nj8+bN8fPz8+fPx8PDA5Cfn38yMjLjx4/Hxsa4fPkygE2bNjE1NTV16tTR0dGxs7P79u2bXbt2ycnJ+c9//sP+/fuZmZnR0dHOnTtHRkYCGDBggLy8PAAcO3aMnp4eS0vLkydPJj8/n6+vb8+ePW+//XaRkZFCoV
